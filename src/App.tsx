@@ -28,7 +28,7 @@ interface Song {
   lyrics: string;
 }
 
-const drawerWidth = 240;
+const drawerWidth = 280;
 
 const theme = createTheme({
   palette: {
@@ -43,19 +43,19 @@ const theme = createTheme({
     },
   },
   typography: {
-    fontFamily: 'Inter, sans-serif',
+    fontFamily: 'Helvetica, sans-serif',
   },
 });
 
 const MainContent = styled(Box)({
   flexGrow: 1,
-  padding: theme.spacing(3),
+  padding: theme.spacing(1),
   height: '100vh',
   overflowY: 'auto',
 });
 
 const TitleTypography = styled(Typography)({
-  fontSize: '2rem',
+  fontSize: '1.5rem',
   fontWeight: 'bold',
   marginBottom: theme.spacing(2),
   color: theme.palette.primary.main,
@@ -65,11 +65,7 @@ const LyricsPre = styled('pre')({
   whiteSpace: 'pre-wrap',
   wordWrap: 'break-word',
   fontSize: '1rem',
-  lineHeight: 1.6,
-  backgroundColor: theme.palette.secondary.main,
-  padding: theme.spacing(2),
-  borderRadius: theme.shape.borderRadius,
-  border: `1px solid ${theme.palette.secondary.light}`,
+  lineHeight: 1.2,
 });
 
 const url= 'https://gist.githubusercontent.com/mkitowski/5284abe7348f5b8fabb513f6a982f21c/raw/e2f5f2434992177f1debc4336c4914911ad07c69/songs.json';
@@ -204,7 +200,7 @@ export default function App() {
             </Box>
           ) : selectedSong ? (
             <Box>
-              <TitleTypography variant="h4">{selectedSong.title}</TitleTypography>
+              <TitleTypography variant="h5">{selectedSong.title}</TitleTypography>
               <LyricsPre>{selectedSong.lyrics}</LyricsPre>
             </Box>
           ) : (
