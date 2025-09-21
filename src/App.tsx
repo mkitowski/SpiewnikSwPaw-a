@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import {
   AppBar,
   Box,
@@ -196,7 +196,7 @@ export default function App() {
             {drawer}
           </Drawer>
         </Box>
-        <MainContent component="main">
+        <MainContent>
           <Toolbar />
           {isLoading ? (
             <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '80vh' }}>
