@@ -68,7 +68,8 @@ const LyricsPre = styled('pre')({
   lineHeight: 1.2,
 });
 
-const url= 'https://gist.githubusercontent.com/mkitowski/5284abe7348f5b8fabb513f6a982f21c/raw/e2f5f2434992177f1debc4336c4914911ad07c69/songs.json';
+const url= '/api/data';
+// const url= 'https://bswp.pl/pliki/songs.json';
 
 export default function App() {
   const [songs, setSongs] = useState<Song[]>([]);
